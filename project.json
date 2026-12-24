@@ -19,10 +19,28 @@
   "accentColor": "#F59E0B",
   "screenshots": [
     {
+      "title": "Home screen",
+      "url": "https://raw.githubusercontent.com/Shanushajahan707/Hal/main/screenshots/hal-home.png",
+      "type": "Application screenshot",
+      "capturedFrom": "Local Angular development server",
+      "note": "The external background image did not load in the local capture environment."
+    },
+    {
+      "title": "Random Quranic guidance",
+      "url": "https://raw.githubusercontent.com/Shanushajahan707/Hal/main/screenshots/hal-guidance.png",
+      "type": "Application screenshot",
+      "capturedFrom": "Local Angular development server"
+    },
+    {
+      "title": "Prayer time location form",
+      "url": "https://raw.githubusercontent.com/Shanushajahan707/Hal/main/screenshots/hal-location.png",
+      "type": "Application screenshot",
+      "capturedFrom": "Local Angular development server"
+    },
+    {
       "title": "Repository image asset",
       "url": "https://raw.githubusercontent.com/Shanushajahan707/Hal/main/src/assets/download%20(2).png",
-      "type": "GitHub image",
-      "note": "The only image currently tracked in the repository; it is not an application screenshot."
+      "type": "GitHub image"
     }
   ],
   "keyMilestones": [
@@ -39,8 +57,9 @@
     "surahAyahReferences": 114,
     "prayerTimesDisplayed": 5,
     "prayerTimeDataProvider": "Aladhan API",
-    "commitsInAvailableLocalHistory": 1
+    "applicationFeatureCommits": 1
   },
+  "commitTimelineScope": "Application feature changes; metadata and screenshot commits are excluded.",
   "commitTimeline": [
     {
       "date": "2026-01-05T13:57:51+05:30",
